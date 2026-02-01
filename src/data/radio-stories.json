@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "역대급 사연 - 군대 썰",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "category": "군대"
+  },
+  {
+    "id": "2",
+    "title": "소름돋는 괴담 사연",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "category": "괴담"
+  },
+  {
+    "id": "3",
+    "title": "웃긴 일상 사연",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "category": "일상"
+  }
+]

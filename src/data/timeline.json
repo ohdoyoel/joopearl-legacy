@@ -1,0 +1,147 @@
+[
+  {
+    "id": "birth",
+    "year": 1981,
+    "month": 9,
+    "day": 26,
+    "title": "서울 출생",
+    "description": "서울특별시 도봉구 월계동(현 노원구)에서 출생. 민중미술가 주재환의 아들로 태어남",
+    "category": "personal"
+  },
+  {
+    "id": "debut",
+    "year": 2002,
+    "title": "웹툰 데뷔",
+    "description": "삼류만화(스타크래프트 등) 연재 시작",
+    "category": "career"
+  },
+  {
+    "id": "jjam1",
+    "year": 2005,
+    "title": "짬 시즌1 연재",
+    "description": "군대생활을 소재로 한 웹툰 연재. 큰 인기를 얻음",
+    "category": "work"
+  },
+  {
+    "id": "award2006",
+    "year": 2006,
+    "title": "독자만화대상 신인상",
+    "description": "짬으로 독자만화대상 신인상 수상",
+    "category": "award"
+  },
+  {
+    "id": "jjam2",
+    "year": 2007,
+    "title": "짬 시즌2 연재",
+    "description": "짬 시즌2 연재 완료",
+    "category": "work"
+  },
+  {
+    "id": "infinitePower",
+    "year": 2008,
+    "title": "무한동력 연재",
+    "description": "취업준비생들의 이야기를 다룬 웹툰 연재. 후에 뮤지컬로도 제작됨",
+    "category": "work"
+  },
+  {
+    "id": "marriage",
+    "year": 2010,
+    "month": 11,
+    "day": 13,
+    "title": "결혼",
+    "description": "삽화가 한수자와 결혼",
+    "category": "personal"
+  },
+  {
+    "id": "sinAndTogether",
+    "year": 2010,
+    "month": 1,
+    "title": "신과함께 연재 시작",
+    "description": "네이버 웹툰 입성. 신과함께 저승편 연재 개시",
+    "category": "work"
+  },
+  {
+    "id": "award2011",
+    "year": 2011,
+    "title": "대한민국 콘텐츠 어워드 대통령상",
+    "description": "신과함께 저승편으로 만화대상 대통령상, 독자만화대상 대상 수상",
+    "category": "award"
+  },
+  {
+    "id": "son1",
+    "year": 2013,
+    "month": 1,
+    "title": "장남 출생",
+    "description": "아들 주선재 출생",
+    "category": "personal"
+  },
+  {
+    "id": "jebiwon",
+    "year": 2013,
+    "title": "제비원 이야기 연재",
+    "description": "네이버 웹툰 제비원 이야기 연재",
+    "category": "work"
+  },
+  {
+    "id": "son2",
+    "year": 2016,
+    "title": "차남 출생",
+    "description": "아들 주선율 출생",
+    "category": "personal"
+  },
+  {
+    "id": "webtoonAssociation",
+    "year": 2017,
+    "month": 5,
+    "day": 27,
+    "title": "한국웹툰작가협회 부회장",
+    "description": "한국웹툰작가협회 발기인 및 1대 부회장 취임",
+    "category": "career"
+  },
+  {
+    "id": "bingtanghuluStart",
+    "year": 2017,
+    "month": 4,
+    "title": "빙탕후루 연재 시작",
+    "description": "네이버 웹툰 빙탕후루 연재 개시",
+    "category": "work"
+  },
+  {
+    "id": "movie1",
+    "year": 2017,
+    "month": 12,
+    "title": "신과함께-죄와 벌 개봉",
+    "description": "신과함께 1편 영화 개봉. 천만 관객 돌파",
+    "category": "milestone"
+  },
+  {
+    "id": "movie2",
+    "year": 2018,
+    "month": 8,
+    "title": "신과함께-인과 연 개봉",
+    "description": "신과함께 2편 영화 개봉. 천만 관객 돌파. 쌍천만 달성",
+    "category": "milestone"
+  },
+  {
+    "id": "twitchStart",
+    "year": 2019,
+    "title": "트위치 방송 시작",
+    "description": "트위치 개인방송 시작. 침착맨 채널 고정 게스트로 활동",
+    "category": "career"
+  },
+  {
+    "id": "weeperlash",
+    "year": 2020,
+    "month": 3,
+    "title": "위펄래쉬 콘텐츠 시작",
+    "description": "웹툰작가 지망생들의 원고를 첨삭지도하는 콘텐츠 시작",
+    "category": "career"
+  },
+  {
+    "id": "chzzk",
+    "year": 2024,
+    "title": "치지직 방송 시작",
+    "description": "트위치 한국 사업 철수 후 치지직으로 플랫폼 이동",
+    "category": "career"
+  }
+]

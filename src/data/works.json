@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bingtanghuluWebtoon",
+    "title": "빙탕후루",
+    "year": 2017,
+    "description": "네이버 웹툰 연재작. 중국 청나라 배경의 역사 드라마",
+    "platform": "네이버 웹툰",
+    "link": "https://comic.naver.com/webtoon/list?titleId=703846"
+  },
+  {
+    "id": "geomhyupjeongi",
+    "title": "검협전기",
+    "year": 2016,
+    "description": "브랜드 웹툰. 무협 장르",
+    "platform": "브랜드 웹툰"
+  },
+  {
+    "id": "maowangCorp",
+    "title": "(주)마왕",
+    "year": 2015,
+    "description": "엔씨소프트 공식 블로그 연재작",
+    "platform": "엔씨소프트"
+  },
+  {
+    "id": "manhwaWar",
+    "title": "만화전쟁",
+    "year": 2015,
+    "description": "피키툰 연재작",
+    "platform": "피키툰"
+  },
+  {
+    "id": "jebiwonStory",
+    "title": "제비원 이야기",
+    "year": 2013,
+    "description": "네이버 웹툰 연재작",
+    "platform": "네이버 웹툰",
+    "link": "https://comic.naver.com/webtoon/list?titleId=605137"
+  },
+  {
+    "id": "setisseoSsuk",
+    "title": "셋이서 쑥",
+    "year": 2013,
+    "description": "KT olleh 마켓웹툰 연재. 육아일기 웹툰",
+    "platform": "올레 마켓웹툰"
+  },
+  {
+    "id": "sinAndTogether",
+    "title": "신과함께",
+    "year": 2010,
+    "endYear": 2012,
+    "description": "네이버 웹툰 대표작. 저승편(2010), 이승편(2011), 신화편(2012). 영화화되어 쌍천만 관객 돌파",
+    "platform": "네이버 웹툰",
+    "link": "https://comic.naver.com/webtoon/list?titleId=697685"
+  },
+  {
+    "id": "spotseuniuseu",
+    "title": "스포쓰늬우스",
+    "year": 2009,
+    "endYear": 2011,
+    "description": "스포츠 토토 사이트 베트맨 연재작",
+    "platform": "베트맨"
+  },
+  {
+    "id": "infinitePower",
+    "title": "무한동력",
+    "year": 2008,
+    "description": "취업준비생들의 이야기를 다룬 웹툰. 연극, 뮤지컬로도 제작됨",
+    "platform": "야후/네이버 웹툰",
+    "link": "https://comic.naver.com/webtoon/list?titleId=22897"
+  },
+  {
+    "id": "jjam",
+    "title": "짬",
+    "year": 2005,
+    "endYear": 2007,
+    "description": "군대생활을 소재로 한 만화. 시즌1(2005), 시즌2(2007). 독자만화대상 신인상 수상",
+    "platform": "ExCF/단행본"
+  },
+  {
+    "id": "samryuManhwa",
+    "title": "삼류만화",
+    "year": 2002,
+    "description": "차두리 강슛, 스타크래프트 등 초기 아마추어 만화",
+    "platform": "개인 웹사이트"
+  }
+]

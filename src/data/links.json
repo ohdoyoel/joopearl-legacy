@@ -1,0 +1,58 @@
+[
+  {
+    "id": "youtube",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@joopearl",
+    "description": "주펄 공식 유튜브 채널",
+    "icon": "youtube"
+  },
+  {
+    "id": "chzzk",
+    "platform": "치지직",
+    "url": "https://chzzk.naver.com/e9c433c5ef39c59297a3d2f699c40ad3",
+    "description": "주호민 치지직 채널",
+    "icon": "chzzk"
+  },
+  {
+    "id": "twitter",
+    "platform": "X (Twitter)",
+    "url": "https://twitter.com/noizemasta",
+    "description": "@noizemasta",
+    "icon": "twitter"
+  },
+  {
+    "id": "instagram",
+    "platform": "Instagram",
+    "url": "https://instagram.com/noizemasta",
+    "description": "@noizemasta",
+    "icon": "instagram"
+  },
+  {
+    "id": "blog",
+    "platform": "네이버 블로그",
+    "url": "https://blog.naver.com/noizemasta",
+    "description": "쭈서방",
+    "icon": "naver"
+  },
+  {
+    "id": "fancafe",
+    "platform": "팬카페",
+    "url": "https://cafe.naver.com/zilioner",
+    "description": "침착맨 공식 팬카페",
+    "icon": "cafe"
+  },
+  {
+    "id": "webtoon",
+    "platform": "네이버 웹툰",
+    "url": "https://comic.naver.com/artistTitle?artistId=3324",
+    "description": "주호민 작가 작품 모음",
+    "icon": "webtoon"
+  },
+  {
+    "id": "namuwiki",
+    "platform": "나무위키",
+    "url": "https://namu.wiki/w/%EC%A3%BC%ED%98%B8%EB%AF%BC",
+    "description": "주호민 문서",
+    "icon": "wiki"
+  }
+]

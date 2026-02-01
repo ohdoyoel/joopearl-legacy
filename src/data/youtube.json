@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sample1",
+    "title": "주펄 하이라이트 - 예시 영상 1",
+    "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    "publishedAt": "2024-01-15",
+    "playlistId": "highlights",
+    "playlistTitle": "하이라이트",
+    "category": "highlight"
+  },
+  {
+    "id": "sample2",
+    "title": "주펄 풀영상 - 예시 방송 1",
+    "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    "publishedAt": "2024-01-10",
+    "playlistId": "fullstreams",
+    "playlistTitle": "다시보기",
+    "category": "fullstream"
+  },
+  {
+    "id": "sample3",
+    "title": "주펄 하이라이트 - 예시 영상 2",
+    "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    "publishedAt": "2024-01-08",
+    "playlistId": "highlights",
+    "playlistTitle": "하이라이트",
+    "category": "highlight"
+  }
+]

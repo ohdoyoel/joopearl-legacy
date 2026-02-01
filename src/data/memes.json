@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "imageUrl": "https://i.imgur.com/placeholder1.jpg",
+    "caption": "Legend Meme 1",
+    "originalUrl": "https://example.com/original1"
+  },
+  {
+    "id": "2",
+    "imageUrl": "https://i.imgur.com/placeholder2.jpg",
+    "caption": "Legend Meme 2",
+    "originalUrl": "https://example.com/original2"
+  },
+  {
+    "id": "3",
+    "imageUrl": "https://i.imgur.com/placeholder3.jpg",
+    "caption": "Legend Meme 3",
+    "originalUrl": "https://example.com/original3"
+  }
+]
